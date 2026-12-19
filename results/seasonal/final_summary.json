@@ -1,0 +1,107 @@
+{
+  "active_configurations": {
+    "1": {
+      "candidate_coverage": {
+        "mean": 0.06473489519112208,
+        "sd": null,
+        "seed_values": [
+          0.06473489519112208
+        ]
+      },
+      "pr_auc_legacy": {
+        "mean": 0.1515920738146655,
+        "sd": null,
+        "seed_values": [
+          0.1515920738146655
+        ]
+      },
+      "recall_at_1": {
+        "mean": 0.05240443896424168,
+        "sd": null,
+        "seed_values": [
+          0.05240443896424168
+        ]
+      },
+      "recall_at_3": {
+        "mean": 0.06473489519112208,
+        "sd": null,
+        "seed_values": [
+          0.06473489519112208
+        ]
+      },
+      "routing_coverage": {
+        "mean": 0.10542540073982737,
+        "sd": null,
+        "seed_values": [
+          0.10542540073982737
+        ]
+      }
+    },
+    "7": {
+      "candidate_coverage": {
+        "mean": 0.25400739827373614,
+        "sd": null,
+        "seed_values": [
+          0.25400739827373614
+        ]
+      },
+      "pr_auc_legacy": {
+        "mean": 0.21632980456309764,
+        "sd": null,
+        "seed_values": [
+          0.21632980456309764
+        ]
+      },
+      "recall_at_1": {
+        "mean": 0.1337854500616523,
+        "sd": null,
+        "seed_values": [
+          0.1337854500616523
+        ]
+      },
+      "recall_at_3": {
+        "mean": 0.1812577065351418,
+        "sd": null,
+        "seed_values": [
+          0.1812577065351418
+        ]
+      },
+      "routing_coverage": {
+        "mean": 0.48212083847102344,
+        "sd": null,
+        "seed_values": [
+          0.48212083847102344
+        ]
+      }
+    }
+  },
+  "archived_baselines": {
+    "Synthesized_Nordland_200_128.pkl": {
+      "method": "Region-VLAD; archived release outputs",
+      "pr_auc_legacy": 0.538773944092125,
+      "query_count": 1622,
+      "recall_at_1": 0.31750924784217016,
+      "source": "https://github.com/Ahmedest61/CNN-Region-VLAD-VPR"
+    },
+    "Synthesized_Nordland_400_256.pkl": {
+      "method": "Region-VLAD; archived release outputs",
+      "pr_auc_legacy": 0.5465957018917198,
+      "query_count": 1622,
+      "recall_at_1": 0.3532675709001233,
+      "source": "https://github.com/Ahmedest61/CNN-Region-VLAD-VPR"
+    }
+  },
+  "dataset": "Synthesized Nordland",
+  "expert_count": 31,
+  "historical_0_838_reproduced": false,
+  "protocol_id": "5a05a2da0d853a591ef6fb4eb86cea9afafceabe65b91a224b4a06eef405cd49",
+  "query_count": 1622,
+  "query_season": "winter",
+  "reference_count": 1622,
+  "reference_season": "summer",
+  "reporting": "Both RoboGuide scores were measured with the same newly trained hierarchy and the complete verified Summer-reference/Winter-query protocol. Do not pair either with historical Spring/Fall results. Primary retrieval recall uses every query in its denominator; legacy PR-AUC retains the archived correctness-score convention.",
+  "status": "complete",
+  "training_seeds": [
+    17
+  ]
+}

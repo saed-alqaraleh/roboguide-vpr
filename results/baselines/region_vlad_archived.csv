@@ -1,0 +1,3 @@
+archive,method,pr_auc_legacy,query_count,recall_at_1,source
+Synthesized_Nordland_200_128.pkl,Region-VLAD; archived release outputs,0.538773944092125,1622,0.31750924784217016,https://github.com/Ahmedest61/CNN-Region-VLAD-VPR
+Synthesized_Nordland_400_256.pkl,Region-VLAD; archived release outputs,0.5465957018917198,1622,0.3532675709001233,https://github.com/Ahmedest61/CNN-Region-VLAD-VPR

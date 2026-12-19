@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+outputs/
+data/
+*.pt
+*.pth
+*.partial
+
+*.pth.tar
+*.pkl
+*.npy
+.pytest_cache/

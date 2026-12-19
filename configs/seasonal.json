@@ -1,0 +1,17 @@
+{
+  "decode_workers": 8,
+  "expert_epochs": 25,
+  "feature_batch_size": 64,
+  "frame_radius": 2,
+  "hog_cosine_threshold": 0.69,
+  "max_references_per_expert": 64,
+  "router_epochs": 40,
+  "split_seed": 1701,
+  "timing_queries": 128,
+  "timing_repeats": 2,
+  "timing_seed": 20261005,
+  "training_batch_size": 128,
+  "training_seeds": [
+    17
+  ]
+}

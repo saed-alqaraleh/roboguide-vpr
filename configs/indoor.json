@@ -1,0 +1,28 @@
+{
+  "checkpoint_every_epochs": 5,
+  "decode_workers": 8,
+  "evaluation_batch_size": 1,
+  "expert_epochs": 25,
+  "feature_batch_size": 64,
+  "local_pretrained_weights": null,
+  "measure_latency": true,
+  "mixed_precision_training": true,
+  "pretraining_source": "places365",
+  "router_epochs": 40,
+  "routing_breadths": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    11
+  ],
+  "split_seed": 20261005,
+  "training_batch_size": 64,
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "validation_coverage_target": 0.95
+}

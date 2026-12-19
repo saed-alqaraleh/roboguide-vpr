@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this research software and the associated RoboGuide manuscript."
+title: "RoboGuide: Learning Where to Search and What to Compute in Hierarchical Visual Place Recognition"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Saed
+    family-names: Alqaraleh
+    affiliation: "Mutah University, Jordan"
+  - given-names: Abdulmohsen Abduljaleel
+    family-names: Bukhamseen
+    affiliation: "Al Anjal Private Schools, Saudi Arabia"
+  - given-names: Ahmad
+    family-names: El Jouma
+    affiliation: "Hasan Kalyoncu University, Türkiye"
+  - given-names: Badar
+    family-names: Almarri
+    affiliation: "King Faisal University, Saudi Arabia"
+  - given-names: "A. H."
+    family-names: Abdul Hafez
+    affiliation: "King Faisal University, Saudi Arabia"
+keywords:
+  - visual place recognition
+  - hierarchical recognition
+  - conditional computation
+  - routing coverage
+  - selective neural execution
+  - reproducible research

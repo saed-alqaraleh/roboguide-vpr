@@ -1,0 +1,14 @@
+{
+  "selected_k": 1,
+  "coverage_target": 0.95,
+  "validation_count": 22,
+  "coverage_by_k": {
+    "1": 0.9545454545454546,
+    "2": 0.9545454545454546,
+    "3": 0.9545454545454546,
+    "5": 1.0,
+    "7": 1.0,
+    "11": 1.0
+  },
+  "selection_data": "router_validation_only"
+}

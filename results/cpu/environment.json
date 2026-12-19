@@ -1,0 +1,71 @@
+{
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "logical_cpu_count": 2,
+  "affinity": 2,
+  "threads": 2,
+  "interop_threads": 1,
+  "opencv_threads": 1,
+  "blas": [
+    {
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "internal_api": "openmp",
+      "num_threads": 2,
+      "version": null
+    },
+    {
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "version": "0.3.15",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "torchvision": "0.29.1+cpu",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "protocol_id": "02397f95c6d1f7d42e273cc62493d918cf4c5f7577ed6d8f5a76df0b1d6fa7a0",
+  "seed": 17,
+  "model_sha256": {
+    "base.pt": "dec0f2e70d5df7c59f09278fbd90bc6c9b8efb77c2641493aa4c88826a57f7e9",
+    "router_tail.pt": "5e9e2e972af57b8659693b0e86b33d50026fc3ce4fa65f80d15c1fdc05053b67",
+    "expert_A_tail.pt": "1eb5028f2c0411ebf93a97a3cd42851a800dc7e08f143b0e5f1faa49f86aeb72",
+    "expert_B_tail.pt": "bcc0ea73521d49b6767f267be6daad989f1f3451eecd09ca044e36e74c4e918d",
+    "expert_C_tail.pt": "62f9fc65f7a59f55bdf264c1f1a0ab85b394742e5ae48290f936bc27dd5fce0d",
+    "expert_D_tail.pt": "285a086f80756bde9b356f8cd59730a22c92f5994146593d252e884a956ddb91",
+    "expert_E_tail.pt": "4475fa4971314deacf92d60882b3c52fadf14aee187d981fb9f4e243d25389b6",
+    "expert_F_tail.pt": "0041d017f855aebc7bf95b2273de04fe2527bcfb203a62f2b8f63bc254b8aca0",
+    "expert_G_tail.pt": "e245aa632b6ec52172b7f643ebf96c6530f17e13abd8e855a2896130dcc22dec",
+    "expert_H_tail.pt": "f7644aeeecd42271b7a0bfc2932485d0ad51b9fdc58febc9635596a5e0beb424",
+    "expert_I_tail.pt": "9ea607beb487ad62cfa45dfca6329bb5a8fd5883aab771955155d763813ec3e0",
+    "expert_J_tail.pt": "58820feabaae43fe7ae241aae6c1d12af71c79b21e17b3c6f500caf7d7e7313f",
+    "expert_K_tail.pt": "4828fac26186568f9475f54b76de128b42984e573bb1a07ba6e53ecd5aa73084"
+  },
+  "query_manifest_sha256": "cb407347dbf9146b5b775269dafe11884bf2494b5df7c60cc0f4a2f79b6816ed",
+  "reference_manifest_sha256": "76acde87842d3299bc11bbfac783d99bb33f982ee1d97734690d129b59360514",
+  "mapping_sha256": "9d1ce9f680367f0dd7a16062ddc0c6af811bceb310933522581dbd44c8f1c2fd",
+  "profile_source_sha256": "7aabd8c24f04114393dec947a2a38a55905e17c597e543bc6f42adc14ad19416",
+  "common_sha256": "8f94264266311a8d138a1b952c3b2396f09b8304e8a3a9f809d204b32c64d4bb",
+  "batch_size": 1,
+  "precision": "FP32 CNN / float64 original cosine",
+  "scope": "local JPEG read, decode, resize, JPEG round-trip, normalization, full router and selected full experts, index mapping and cosine ranking; resident CNNs and cached unit reference vectors; no cached query tensors/descriptors/scores; excludes offline cache build and model loading",
+  "warmup_per_k_per_session": 5,
+  "repeats": 3,
+  "block": 3,
+  "breadths": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    11
+  ],
+  "query_count": 33
+}

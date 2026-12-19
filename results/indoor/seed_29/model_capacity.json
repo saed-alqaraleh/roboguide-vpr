@@ -1,0 +1,20 @@
+{
+  "router_parameters": 11182155,
+  "expert_parameters": {
+    "A": 11190876,
+    "B": 11193954,
+    "C": 11182668,
+    "D": 11189850,
+    "E": 11189337,
+    "F": 11182155,
+    "G": 11183694,
+    "H": 11182668,
+    "I": 11187285,
+    "J": 11188311,
+    "K": 11191902
+  },
+  "trainable_router_parameters": 8399371,
+  "runtime_models": "one full router plus one full reference-class expert per room",
+  "all_resident_parameters": 134244855,
+  "fp32_parameter_storage_mb": 512.1034812927246
+}
