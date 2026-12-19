@@ -6,7 +6,11 @@ Synthesized Nordland: use summer references and winter queries, 1,622 unique fra
 
 Places365 initialization: acquire the exact ResNet-18 weights from the official Places365 project; the source records its historical download endpoint. Patch-NetVLAD uses the official storage preset, Mapillary WPCA128 checkpoint, commit d7fc6e874e54f18a71e19eaa01f92313177060a3, global top 100 and local reranking. Use upstream software and weight terms rather than assuming the code license covers weights. No third-party weights, repositories, image vectors or descriptor caches are distributed.
 
-The original implementation and derived research evidence are staged for public inspection. No open-source license is granted until the rights holders approve the proposed MIT software license. Original photographs, third-party materials, model weights and derived records retain their applicable terms.
+## License and reuse
+
+The original RoboGuide software (including the original source code, verification and experiment scripts, tests, configuration files, and associated software documentation) is released under the [MIT License](../LICENSE), SPDX identifier `MIT`.
+
+The software license does not grant additional redistribution or reuse rights for research data, derived experimental records, reference/query manifests, numerical figures, third-party software, pretrained weights, fitted checkpoints, or original photographs. These materials retain their applicable rights and terms; no separate open-data license is granted by this release. Third-party resources must be acquired and used under their own terms.
 
 Before any new run, validate the images:
 ```bash

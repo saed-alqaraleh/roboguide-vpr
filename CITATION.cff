@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this research software and the associated RoboGuide manuscript."
 title: "RoboGuide: Learning Where to Search and What to Compute in Hierarchical Visual Place Recognition"
 type: software
+license: MIT
 version: "1.0.0"
 authors:
   - given-names: Saed
