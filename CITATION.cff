@@ -4,6 +4,9 @@ title: "RoboGuide: Learning Where to Search and What to Compute in Hierarchical 
 type: software
 license: MIT
 version: "1.0.0"
+date-released: 2026-12-19
+doi: "10.5281/zenodo.25421221"
+repository-code: "https://github.com/saed-alqaraleh/roboguide-vpr"
 authors:
   - given-names: Saed
     family-names: Alqaraleh

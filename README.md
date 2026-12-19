@@ -1,6 +1,6 @@
 # RoboGuide: Learning Where to Search and What to Compute in Hierarchical Visual Place Recognition
 
-[![Verify archived evidence](https://github.com/saed-alqaraleh/roboguide-vpr/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/roboguide-vpr/actions/workflows/verify.yml)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421221.svg)](https://doi.org/10.5281/zenodo.25421221) [![Verify archived evidence](https://github.com/saed-alqaraleh/roboguide-vpr/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/saed-alqaraleh/roboguide-vpr/actions/workflows/verify.yml)
 
 **Coverage-aware reference search · Conditional neural execution · Representation-aware retrieval**
 
@@ -193,6 +193,8 @@ The complete timing evidence, including median and 95th-percentile values for al
 ## Citation and research provenance
 
 When citing RoboGuide, reference the associated manuscript and this research software version. Machine-readable software citation metadata is provided in [CITATION.cff](CITATION.cff).
+
+**Permanent research archive:** [RoboGuide v1.0.0](https://github.com/saed-alqaraleh/roboguide-vpr/releases/tag/v1.0.0) is archived on Zenodo at [10.5281/zenodo.25421221](https://doi.org/10.5281/zenodo.25421221). This version-specific DOI identifies the frozen software and experimental evidence accompanying the manuscript.
 
 **RoboGuide authors:** Saed Alqaraleh, Abdulmohsen Abduljaleel Bukhamseen, Ahmad El Jouma, Badar Almarri, and A. H. Abdul Hafez. See [author affiliations and contributions](docs/AUTHORS.md).
 
