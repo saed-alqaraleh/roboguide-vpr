@@ -1,6 +1,5 @@
-# Reproducibility contributions
+## **Research Contributions**
 
-Use a separate output directory for reruns. Never overwrite frozen evidence.
-Report the protocol, seed, dependencies, hardware and result differences.
-New evidence must be distinguished from original observations. Do not submit
-private data, credentials, identifying paths or unlicensed assets.
+Contributions that advance RoboGuide’s reproducibility, computational efficiency, and recognition methodology are welcome.
+
+To maintain scientific integrity and reproducibility, contributions should follow documented experimental protocols, report relevant configurations and computational environments, preserve the original research evidence, and comply with applicable data and software licenses.
